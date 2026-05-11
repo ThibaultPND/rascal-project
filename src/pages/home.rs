@@ -39,7 +39,7 @@ pub fn Home() -> impl IntoView {
                     />
                 </picture>
 
-                <h1>"Welcome to Leptos"</h1>
+                <h1>"Welcome to Rascal"</h1>
 
                 <div class="buttons">
                     <Button />
